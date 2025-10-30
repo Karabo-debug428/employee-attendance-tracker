@@ -1,0 +1,82 @@
+/* Custom Styles for Employee Attendance Tracker */
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+.bg-light {
+  background-color: #f8f9fa !important;
+}
+
+.nav-pills .nav-link {
+  color: #495057;
+  font-weight: 600;
+  border-radius: 8px;
+  margin: 0 2px;
+  transition: all 0.3s ease;
+}
+
+.nav-pills .nav-link.active {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+}
+
+.nav-pills .nav-link:hover:not(.active) {
+  background-color: #e9ecef;
+  transform: translateY(-1px);
+}
+
+.card {
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.table th {
+  background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+  font-weight: 600;
+  border-top: none;
+}
+
+footer {
+  border-top: 3px solid #007bff;
+}
+
+footer h5, footer h6 {
+  color: #ffffff;
+}
+
+footer .text-muted {
+  color: #adb5bd !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  
+  .card-body {
+    padding: 1rem !important;
+  }
+  
+  footer .row > div {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Loading animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tab-pane {
+  animation: fadeIn 0.3s ease-in-out;
+}
